@@ -1,0 +1,100 @@
+{
+ "Times New Roman": {
+  "regular": "C:/Windows/Fonts/times.ttf",
+  "bold": "C:/Windows/Fonts/timesbd.ttf",
+  "italic": "C:/Windows/Fonts/timesi.ttf",
+  "boldItalic": "C:/Windows/Fonts/timesbi.ttf"
+ },
+ "Arial": {
+  "regular": "C:/Windows/Fonts/arial.ttf",
+  "bold": "C:/Windows/Fonts/arialbd.ttf",
+  "italic": "C:/Windows/Fonts/ariali.ttf",
+  "boldItalic": "C:/Windows/Fonts/arialbi.ttf"
+ },
+ "Courier New": {
+  "regular": "C:/Windows/Fonts/cour.ttf",
+  "bold": "C:/Windows/Fonts/courbd.ttf",
+  "italic": "C:/Windows/Fonts/couri.ttf",
+  "boldItalic": "C:/Windows/Fonts/courbi.ttf"
+ },
+ "Calibri": {
+  "regular": "C:/Windows/Fonts/calibri.ttf",
+  "bold": "C:/Windows/Fonts/calibrib.ttf",
+  "italic": "C:/Windows/Fonts/calibrii.ttf",
+  "boldItalic": "C:/Windows/Fonts/calibriz.ttf"
+ },
+ "Cambria": {
+  "regular": "C:/Windows/Fonts/cambria.ttc",
+  "bold": "C:/Windows/Fonts/cambriab.ttf",
+  "italic": "C:/Windows/Fonts/cambriai.ttf",
+  "boldItalic": "C:/Windows/Fonts/cambriaz.ttf"
+ },
+ "Consolas": {
+  "regular": "C:/Windows/Fonts/consola.ttf",
+  "bold": "C:/Windows/Fonts/consolab.ttf",
+  "italic": "C:/Windows/Fonts/consolai.ttf",
+  "boldItalic": "C:/Windows/Fonts/consolaz.ttf"
+ },
+ "Cambria Math": {
+  "regular": "C:/Windows/Fonts/cambria.ttc",
+  "index": 1
+ },
+ "Symbol": {
+  "regular": "C:/Windows/Fonts/symbol.ttf"
+ },
+ "Wingdings": {
+  "regular": "C:/Windows/Fonts/wingding.ttf"
+ },
+ "SimSun": {
+  "regular": "C:/Windows/Fonts/simsun.ttc",
+  "index": 0
+ },
+ "MS Gothic": {
+  "regular": "C:/Windows/Fonts/msgothic.ttc",
+  "index": 0
+ },
+ "Microsoft JhengHei": {
+  "regular": "C:/Windows/Fonts/msjh.ttc",
+  "bold": "C:/Windows/Fonts/msjhbd.ttc",
+  "index": 0
+ },
+ "Microsoft YaHei": {
+  "regular": "C:/Windows/Fonts/msyh.ttc",
+  "index": 0
+ },
+ "Malgun Gothic": {
+  "regular": "C:/Windows/Fonts/malgun.ttf"
+ },
+ "Yu Gothic": {
+  "regular": "C:/Windows/Fonts/YuGothM.ttc",
+  "index": 0
+ },
+ "Microsoft Yi Baiti": {
+  "regular": "C:/Windows/Fonts/msyi.ttf"
+ },
+ "Leelawadee UI": {
+  "regular": "C:/Windows/Fonts/LeelawUI.ttf",
+  "bold": "C:/Windows/Fonts/LeelaUIb.ttf"
+ },
+ "Sylfaen": {
+  "regular": "C:/Windows/Fonts/sylfaen.ttf"
+ },
+ "Ebrima": {
+  "regular": "C:/Windows/Fonts/ebrima.ttf",
+  "bold": "C:/Windows/Fonts/ebrimabd.ttf"
+ },
+ "Myanmar Text": {
+  "regular": "C:/Windows/Fonts/mmrtext.ttf",
+  "bold": "C:/Windows/Fonts/mmrtextb.ttf"
+ },
+ "Microsoft Himalaya": {
+  "regular": "C:/Windows/Fonts/himalaya.ttf"
+ },
+ "Mongolian Baiti": {
+  "regular": "C:/Windows/Fonts/monbaiti.ttf"
+ },
+ "Gadugi": {
+  "regular": "C:/Windows/Fonts/gadugi.ttf",
+  "bold": "C:/Windows/Fonts/gadugib.ttf"
+ }
+}

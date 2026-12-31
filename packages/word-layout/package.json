@@ -1,0 +1,49 @@
+{
+  "name": "@typslate/word-layout",
+  "version": "0.1.0-beta.1",
+  "description": "A model of Microsoft Word's layout: line and page breaks of a DOCX without Word",
+  "keywords": [
+    "docx",
+    "word",
+    "microsoft-word",
+    "layout",
+    "line-breaking",
+    "justification",
+    "hyphenation"
+  ],
+  "license": "MPL-2.0 AND LPPL-1.3c AND CC-BY-SA-4.0",
+  "author": "flukxr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flukxr/typslate.git",
+    "directory": "packages/word-layout"
+  },
+  "homepage": "https://github.com/flukxr/typslate#readme",
+  "bugs": {
+    "url": "https://github.com/flukxr/typslate/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "data",
+    "!dist/.tsbuildinfo",
+    "!dist/**/*.map"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "dependencies": {
+    "@typslate/core": "0.1.0-beta.1",
+    "fflate": "^0.8.3"
+  }
+}

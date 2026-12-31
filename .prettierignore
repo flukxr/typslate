@@ -1,0 +1,6 @@
+dist/
+node_modules/
+package-lock.json
+packages/word-layout/src/model/
+packages/word-layout/data/
+conformance/**/*.json

@@ -1,0 +1,46 @@
+{
+  "name": "@typslate/docx",
+  "version": "0.1.0-beta.1",
+  "description": "Writes the document model of typslate as DOCX with Word's own headings, lists, tables and equations",
+  "keywords": [
+    "typst",
+    "docx",
+    "word",
+    "converter"
+  ],
+  "license": "MPL-2.0",
+  "author": "flukxr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flukxr/typslate.git",
+    "directory": "packages/docx"
+  },
+  "homepage": "https://github.com/flukxr/typslate#readme",
+  "bugs": {
+    "url": "https://github.com/flukxr/typslate/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/.tsbuildinfo",
+    "!dist/**/*.map"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "dependencies": {
+    "@typslate/core": "0.1.0-beta.1",
+    "docx": "^9.15.4",
+    "fflate": "^0.8.3"
+  }
+}

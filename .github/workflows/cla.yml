@@ -1,0 +1,72 @@
+name: CLA
+
+# Everyone with commits in a pull request, co-authors too, agrees to
+# .github/CLA.md in a comment there; the comment is the signature. The status
+# "CLA" tells whose is missing. This runs with the rights of the repository, so
+# it never checks out the code of the pull request.
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+  issue_comment:
+    types: [created, edited, deleted]
+
+permissions: {}
+
+concurrency:
+  group: cla-${{ github.event.pull_request.number || github.event.issue.number }}
+
+jobs:
+  agreed:
+    if: github.event_name == 'pull_request_target' || github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read # the authors of the commits
+      pull-requests: read # the comments
+      statuses: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
+      # Of the project, who agrees with nobody
+      OWNER: flukxr
+      # With the version of the agreement
+      SENTENCE: I have read the CLA v1 and agree to it
+    steps:
+      - name: Look for the agreement of each author
+        run: |
+          pull=$(gh api graphql --paginate -F number="$NUMBER" \
+            -f owner="${GITHUB_REPOSITORY%/*}" -f name="${GITHUB_REPOSITORY#*/}" \
+            --jq .data.repository.pullRequest -f query='
+              query($owner: String!, $name: String!, $number: Int!, $endCursor: String) {
+                repository(owner: $owner, name: $name) {
+                  pullRequest(number: $number) {
+                    headRefOid
+                    author { login __typename }
+                    commits(first: 100, after: $endCursor) {
+                      nodes { commit { authors(first: 50) { nodes { name user { login } } } } }
+                      pageInfo { hasNextPage endCursor }
+                    }
+                  }
+                }
+              }')
+          sha=$(jq -rs '.[0].headRefOid' <<< "$pull")
+          authors=$(jq -r '
+            (.author | select(.__typename != "Bot").login // empty),
+            (.commits.nodes[].commit.authors.nodes[]
+              | select(.name | endswith("[bot]") | not)
+              | .user.login // "\(.name) (email of no GitHub account)")
+            ' <<< "$pull" | sort -u)
+          agreed=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" |
+            jq -r --arg sentence "$SENTENCE" '
+              .[] | select(.body | test("^\\W*\($sentence)\\W*$"; "i")).user.login')
+          missing=$(grep -vxF -e "$OWNER" -f <(echo "$agreed") <<< "$authors" |
+            paste -sd , || true)
+          if [ -z "$missing" ]; then
+            state=success text="Everyone has agreed"
+          else
+            state=failure text="Comment \"$SENTENCE\": ${missing//,/, }"
+          fi
+          echo "$text"
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$sha" --silent -f context=CLA \
+            -f state="$state" -f description="${text:0:140}" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/HEAD/.github/CLA.md"

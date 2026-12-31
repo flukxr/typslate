@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use typslate or its description of how Word ends a line, please cite it as below.
+title: "typslate: Typst to DOCX, with a model of Word's layout"
+type: software
+authors:
+  - alias: flukxr
+version: 0.1.0-beta.1
+date-released: 2027-01-01
+license: MPL-2.0
+repository-code: https://github.com/flukxr/typslate
+abstract: >-
+  Converts Typst documents to DOCX. Includes a model of the layout of Microsoft
+  Word, with a description of how Word chooses the end of a line since
+  compatibility mode 15 and the measurements it rests on.
+keywords:
+  - typst
+  - docx
+  - microsoft-word
+  - line-breaking
+  - justification

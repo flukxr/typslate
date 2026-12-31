@@ -1,0 +1,44 @@
+{
+  "name": "@typslate/styles",
+  "version": "0.1.0-beta.1",
+  "description": "Styles that typslate formats documents by in place of the look Typst gave them",
+  "keywords": [
+    "typst",
+    "docx",
+    "typslate",
+    "thesis"
+  ],
+  "license": "MIT",
+  "author": "flukxr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flukxr/typslate.git",
+    "directory": "packages/styles"
+  },
+  "homepage": "https://github.com/flukxr/typslate#readme",
+  "bugs": {
+    "url": "https://github.com/flukxr/typslate/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/.tsbuildinfo",
+    "!dist/**/*.map"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "dependencies": {
+    "@typslate/core": "0.1.0-beta.1"
+  }
+}

@@ -1,0 +1,5 @@
+# The same bytes on every system: Prettier and the hyphenation files expect LF
+* text=auto eol=lf
+*.docx binary
+*.pdf binary
+*.png binary

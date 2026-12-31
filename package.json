@@ -1,0 +1,33 @@
+{
+  "name": "typslate-monorepo",
+  "private": true,
+  "description": "Extensible pipeline that turns Typst documents into DOCX and other formats",
+  "license": "MPL-2.0",
+  "author": "flukxr",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/core",
+    "packages/docx",
+    "packages/word-layout",
+    "packages/styles",
+    "packages/cli"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean",
+    "typecheck": "tsc -b",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "npm run typecheck && npm run format:check",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "@flukxr/typscope": "^0.1.0",
+    "@types/node": "^22.0.0",
+    "prettier": "^3.9.6",
+    "typescript": "^7.0.2"
+  }
+}

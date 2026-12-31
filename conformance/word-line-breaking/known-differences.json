@@ -1,0 +1,41 @@
+{
+  "comment": "Cases where the model of typslate ends the line elsewhere than Word. The costs are those of the two choices by the rule; a choice without one shrinks the spaces 0.0003 pt further than the limit.",
+  "differences": [
+    {
+      "id": "wide-7114",
+      "word": { "letters": 6, "hyphen": true },
+      "model": { "letters": 4, "hyphen": true },
+      "costs": { "word": 10676.6, "model": 10675.7 }
+    },
+    {
+      "id": "threshold-5266",
+      "word": { "letters": 3, "hyphen": true },
+      "model": { "letters": 0, "hyphen": false },
+      "costs": { "word": 12241.3, "model": 12233.8 }
+    },
+    {
+      "id": "threshold-5637",
+      "word": { "letters": 2, "hyphen": true },
+      "model": { "letters": 0, "hyphen": false },
+      "costs": { "word": 10535.3, "model": 10521.1 }
+    },
+    {
+      "id": "english-times-1726",
+      "word": { "letters": 6, "hyphen": true },
+      "model": { "letters": 9, "hyphen": false },
+      "costs": { "word": 10520.1, "model": 10502.5 }
+    },
+    {
+      "id": "english-georgia-0584",
+      "word": { "letters": 2, "hyphen": true },
+      "model": { "letters": 0, "hyphen": false },
+      "costs": { "word": 10525.8, "model": 10520.1 }
+    },
+    {
+      "id": "english-arial-0606",
+      "word": { "letters": 8, "hyphen": true },
+      "model": { "letters": 5, "hyphen": true },
+      "costs": { "model": 8961877.4 }
+    }
+  ]
+}
