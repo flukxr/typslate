@@ -254,5 +254,10 @@ runs it over the recordings.
   [#2604](https://github.com/storytold/wordcraft/pull/2604) of October and
   [#12196](https://github.com/storytold/wordcraft/pull/12196) of December 2026.
   Neither weighs a word that hyphenation breaks.
-- What this page adds is one cost for whole words and hyphenated parts alike,
-  with the price of a hyphen, and its form for text that is not justified.
+- The same cost, with a price for the hyphen, was already in the code of
+  [twip](https://github.com/jaxcksn/twip) and
+  [MROffice](https://github.com/XinaTian/MROffice) in November 2026, and for
+  whole words in [ooxml](https://github.com/ChristopherVR/ooxml) in December. We
+  did not know of them: the rule on this page was found from our own recordings
+  of Word.
+- We have not seen the form for text that is not justified anywhere else.
