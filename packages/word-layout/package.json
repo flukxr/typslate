@@ -1,6 +1,6 @@
 {
   "name": "@typslate/word-layout",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "A model of Microsoft Word's layout: line and page breaks of a DOCX without Word",
   "keywords": [
     "docx",
@@ -43,7 +43,7 @@
     "provenance": true
   },
   "dependencies": {
-    "@typslate/core": "0.1.0-beta.1",
+    "@typslate/core": "0.1.0-beta.2",
     "fflate": "^0.8.3"
   }
 }

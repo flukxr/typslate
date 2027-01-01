@@ -4,7 +4,7 @@ title: "typslate: Typst to DOCX, with a model of Word's layout"
 type: software
 authors:
   - alias: flukxr
-version: 0.1.0-beta.1
+version: 0.1.0-beta.2
 date-released: 2027-01-01
 license: MPL-2.0
 repository-code: https://github.com/flukxr/typslate

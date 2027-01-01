@@ -1,6 +1,6 @@
 {
   "name": "@typslate/styles",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "Styles that typslate formats documents by in place of the look Typst gave them",
   "keywords": [
     "typst",
@@ -39,6 +39,6 @@
     "provenance": true
   },
   "dependencies": {
-    "@typslate/core": "0.1.0-beta.1"
+    "@typslate/core": "0.1.0-beta.2"
   }
 }

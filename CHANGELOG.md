@@ -5,6 +5,13 @@ Changelog](https://keepachangelog.com/). The packages share one version.
 Until 1.0.0 any release may change the document model, the API and the
 options.
 
+## [0.1.0-beta.2] - 2027-01-01
+
+### Changed
+
+- `docx`, the library that writes the DOCX, is pinned to 9.24.0, the version
+  the tests run with. Before, npm installed the latest one.
+
 ## [0.1.0-beta.1] - 2027-01-01
 
 The first beta. The README lists what is carried over and what is lost.
@@ -35,4 +42,5 @@ The first beta. The README lists what is carried over and what is lost.
 - Experimental: `--match-typst`, which fits the lines and pages of the DOCX
   to those of Typst.
 
+[0.1.0-beta.2]: https://github.com/flukxr/typslate/releases/tag/v0.1.0-beta.2
 [0.1.0-beta.1]: https://github.com/flukxr/typslate/releases/tag/v0.1.0-beta.1

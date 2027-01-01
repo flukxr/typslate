@@ -1,6 +1,6 @@
 {
   "name": "typslate",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "Converts Typst documents to DOCX with Word's own headings, lists, tables and equations",
   "keywords": [
     "typst",
@@ -39,9 +39,9 @@
   "dependencies": {
     "@flukxr/typscope": "^0.1.0",
     "@flukxr/typst-cli": "^0.15.1-npm.0",
-    "@typslate/core": "0.1.0-beta.1",
-    "@typslate/docx": "0.1.0-beta.1",
-    "@typslate/styles": "0.1.0-beta.1",
-    "@typslate/word-layout": "0.1.0-beta.1"
+    "@typslate/core": "0.1.0-beta.2",
+    "@typslate/docx": "0.1.0-beta.2",
+    "@typslate/styles": "0.1.0-beta.2",
+    "@typslate/word-layout": "0.1.0-beta.2"
   }
 }

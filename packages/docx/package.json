@@ -1,6 +1,6 @@
 {
   "name": "@typslate/docx",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "description": "Writes the document model of typslate as DOCX with Word's own headings, lists, tables and equations",
   "keywords": [
     "typst",
@@ -39,7 +39,7 @@
     "provenance": true
   },
   "dependencies": {
-    "@typslate/core": "0.1.0-beta.1",
+    "@typslate/core": "0.1.0-beta.2",
     "docx": "9.24.0",
     "fflate": "^0.8.3"
   }
