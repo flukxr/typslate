@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@typslate/core": "0.1.0-beta.1",
-    "docx": "^9.15.4",
+    "docx": "9.24.0",
     "fflate": "^0.8.3"
   }
 }
